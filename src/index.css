@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: black;
+  color: white;
+  font-family: sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-text {
+  text-shadow: 0 0 10px #0ea5e9, 0 0 20px #8b5cf6;
+}
+
+.bg-glow {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #0ea5e9, transparent);
+  filter: blur(120px);
+  top: 20%;
+  left: 30%;
+  z-index: -1;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 20px #0ea5e9;
+}
